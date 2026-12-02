@@ -37,5 +37,5 @@ El sistema implementa una arquitectura desacoplada siguiendo los estándares de 
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com/yolanda-bringas23/simep.git](https://github.com/yolanda-bringas23/simep.git)
+   git clone https://github.com/yolanda-bringas23/simep.git
    cd simep
